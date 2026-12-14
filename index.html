@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOOMSDAY</title>
+    <meta
+      name="description"
+      content="A deep-space starry sky with three planets arranged in an inverted equilateral triangle."
+    />
+    <meta property="og:title" content="DOOMSDAY" />
+    <meta
+      property="og:description"
+      content="A deep-space starry sky with three planets arranged in an inverted equilateral triangle."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.bunny.net" crossorigin />
+    <link
+      href="https://fonts.bunny.net/css?family=archivo:600,700,800,900"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <main class="universe">
+      <!-- Deep space cosmic dust and starfield layers -->
+      <div class="sky-backdrop" aria-hidden="true">
+        <div class="nebula-band"></div>
+        <div class="galaxy galaxy-a"></div>
+        <div class="galaxy galaxy-b"></div>
+        <div class="stars-layer stars-far"></div>
+        <div class="stars-layer stars-mid"></div>
+        <div class="stars-layer stars-bright"></div>
+        <span class="shooting-star meteor-1"></span>
+        <span class="shooting-star meteor-2"></span>
+        <span class="shooting-star meteor-3"></span>
+        <span class="shooting-star meteor-4"></span>
+      </div>
+
+      <!-- Top DOOMSDAY countdown -->
+      <header class="top-countdown">
+        <h1 class="doomsday-title">DOOMSDAY</h1>
+        <div class="countdown-row" aria-label="Countdown to December 18, 2026">
+          <div class="count-unit">
+            <span class="count-val">03</span>
+            <span class="count-label">D</span>
+          </div>
+          <span class="count-sep" aria-hidden="true">:</span>
+          <div class="count-unit">
+            <span class="count-val">12</span>
+            <span class="count-label">H</span>
+          </div>
+          <span class="count-sep" aria-hidden="true">:</span>
+          <div class="count-unit">
+            <span class="count-val">25</span>
+            <span class="count-label">M</span>
+          </div>
+          <span class="count-sep" aria-hidden="true">:</span>
+          <div class="count-unit">
+            <span class="count-val count-secs" aria-hidden="true"></span>
+            <span class="count-label">S</span>
+          </div>
+        </div>
+      </header>
+
+      <!-- Upside-down equilateral triangle of 3 planets -->
+      <section class="planet-stage" aria-label="Planetary triad">
+        <!-- Blue Planet: Earth-828 (Top-left) -->
+        <article class="planet planet-blue" tabindex="0">
+          <div class="planet-ring" aria-hidden="true"></div>
+          <div class="planet-sphere">
+            <img
+              src="/assets/planets/earth-828.png"
+              alt="Blue planet with carved 4 landmass"
+              referrerpolicy="no-referrer"
+              draggable="false"
+              class="planet-img"
+            />
+            <div class="planet-lighting" aria-hidden="true"></div>
+            <div class="planet-rim" aria-hidden="true"></div>
+          </div>
+          <div class="planet-popup popup-left" role="tooltip">
+            <span class="popup-title">Earth-828</span>
+          </div>
+        </article>
+
+        <!-- Yellow Planet: Earth-10005 (Top-right) -->
+        <article class="planet planet-yellow" tabindex="0">
+          <div class="planet-ring" aria-hidden="true"></div>
+          <div class="planet-sphere">
+            <img
+              src="/assets/planets/earth-10005.png"
+              alt="Yellow planet with carved X landmass"
+              referrerpolicy="no-referrer"
+              draggable="false"
+              class="planet-img"
+            />
+            <div class="planet-lighting" aria-hidden="true"></div>
+            <div class="planet-rim" aria-hidden="true"></div>
+          </div>
+          <div class="planet-popup popup-right" role="tooltip">
+            <span class="popup-title">Earth-10005</span>
+          </div>
+        </article>
+
+        <!-- Red Planet: Earth-199999 / Earth-616 (Bottom-center) -->
+        <article class="planet planet-red" tabindex="0">
+          <div class="planet-ring" aria-hidden="true"></div>
+          <div class="planet-sphere">
+            <img
+              src="/assets/planets/earth-616.png"
+              alt="Red planet with carved A landmass"
+              referrerpolicy="no-referrer"
+              draggable="false"
+              class="planet-img"
+            />
+            <div class="planet-lighting" aria-hidden="true"></div>
+            <div class="planet-rim" aria-hidden="true"></div>
+          </div>
+          <div class="planet-popup popup-bottom" role="tooltip">
+            <span class="popup-title">Earth-199999</span>
+            <span class="popup-subtitle">Also known as Earth-616</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Bottom-right green holographic pull-out / push-in drawer (closed by default) -->
+      <aside class="holo-drawer" aria-label="Quick links">
+        <input type="checkbox" id="drawer-toggle" class="drawer-checkbox" />
+
+        <nav class="drawer-panel" aria-label="Doomsday actions">
+          <a
+            href="https://www.youtube.com/watch?v=Wb8Tq_HD4E8"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="drawer-btn"
+          >
+            <svg viewBox="0 0 24 24" class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="6 3 20 12 6 21 6 3"></polygon>
+            </svg>
+            <span>Trailer</span>
+          </a>
+
+          <a href="#news" class="drawer-btn">
+            <svg viewBox="0 0 24 24" class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Zm0 0a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"></path>
+              <path d="M18 14h-8"></path>
+              <path d="M15 18h-5"></path>
+              <path d="M10 6h8v4h-8V6Z"></path>
+            </svg>
+            <span>News</span>
+          </a>
+
+          <a
+            href="https://www.imdb.com/title/tt21357150/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="drawer-btn"
+          >
+            <svg viewBox="0 0 24 24" class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 3h6v6"></path>
+              <path d="M10 14 21 3"></path>
+              <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+            </svg>
+            <span>IMDB</span>
+          </a>
+        </nav>
+
+        <label for="drawer-toggle" class="drawer-toggle-btn" title="Toggle navigation">
+          <svg viewBox="0 0 24 24" class="arrow-icon" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6"></path>
+          </svg>
+        </label>
+      </aside>
+
+      <!-- News Subpage (#news pure CSS target view) -->
+      <section id="news" class="news-subpage" aria-label="Doomsday News">
+        <header class="news-header">
+          <div class="news-header-inner">
+            <a href="#" class="news-action-btn">
+              <svg viewBox="0 0 24 24" class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="m12 19-7-7 7-7"></path>
+                <path d="M19 12H5"></path>
+              </svg>
+              <span>Back to TVA</span>
+            </a>
+
+            <h2 class="news-page-title">DOOMSDAY NEWS</h2>
+
+            <a href="#news" class="news-action-btn news-refresh-btn">
+              <svg viewBox="0 0 24 24" class="btn-icon" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8"></path>
+                <path d="M21 3v5h-5"></path>
+                <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16"></path>
+                <path d="M8 16H3v5"></path>
+              </svg>
+              <span>Refresh</span>
+            </a>
+          </div>
+        </header>
+
+        <div class="news-container">
+          <div class="news-grid">
+            <a
+              href="https://www.imdb.com/title/tt21357150/news/"
+              target="_blank"
+              rel="noopener noreferrer"
+              referrerpolicy="no-referrer"
+              class="news-card"
+            >
+              <div>
+                <div class="news-meta">
+                  <span class="news-source">IMDb News</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Latest Feed</span>
+                </div>
+                <h3 class="news-headline">
+                  Avengers: Doomsday — Latest Press, Cast Updates &amp; Industry Coverage
+                </h3>
+              </div>
+              <span class="news-read">
+                <span>Read coverage</span>
+                <svg viewBox="0 0 24 24" class="btn-icon-sm" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M10 14 21 3"></path>
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                </svg>
+              </span>
+            </a>
+
+            <a
+              href="https://variety.com/t/avengers-doomsday/"
+              target="_blank"
+              rel="noopener noreferrer"
+              referrerpolicy="no-referrer"
+              class="news-card"
+            >
+              <div>
+                <div class="news-meta">
+                  <span class="news-source">Variety</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Film Coverage</span>
+                </div>
+                <h3 class="news-headline">
+                  Russo Brothers &amp; Doctor Doom — Ongoing Variety Reports on Avengers: Doomsday
+                </h3>
+              </div>
+              <span class="news-read">
+                <span>Read coverage</span>
+                <svg viewBox="0 0 24 24" class="btn-icon-sm" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M10 14 21 3"></path>
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                </svg>
+              </span>
+            </a>
+
+            <a
+              href="https://www.hollywoodreporter.com/t/avengers-doomsday/"
+              target="_blank"
+              rel="noopener noreferrer"
+              referrerpolicy="no-referrer"
+              class="news-card"
+            >
+              <div>
+                <div class="news-meta">
+                  <span class="news-source">The Hollywood Reporter</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Breaking News</span>
+                </div>
+                <h3 class="news-headline">
+                  Box Office Tracking, World Premiere &amp; Multiverse Crossover Dispatches
+                </h3>
+              </div>
+              <span class="news-read">
+                <span>Read coverage</span>
+                <svg viewBox="0 0 24 24" class="btn-icon-sm" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M10 14 21 3"></path>
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                </svg>
+              </span>
+            </a>
+
+            <a
+              href="https://deadline.com/tag/avengers-doomsday/"
+              target="_blank"
+              rel="noopener noreferrer"
+              referrerpolicy="no-referrer"
+              class="news-card"
+            >
+              <div>
+                <div class="news-meta">
+                  <span class="news-source">Deadline</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Release Desk</span>
+                </div>
+                <h3 class="news-headline">
+                  Theatrical Rollout, Cast Interviews &amp; Production Updates
+                </h3>
+              </div>
+              <span class="news-read">
+                <span>Read coverage</span>
+                <svg viewBox="0 0 24 24" class="btn-icon-sm" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M15 3h6v6"></path>
+                  <path d="M10 14 21 3"></path>
+                  <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
